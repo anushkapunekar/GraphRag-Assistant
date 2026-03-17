@@ -1,0 +1,3 @@
+"""
+GraphRAG Assistant App
+"""

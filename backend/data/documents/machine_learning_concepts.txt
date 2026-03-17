@@ -1,0 +1,23 @@
+Machine Learning is a subset of artificial intelligence that enables computer systems to learn and improve from experience without being explicitly programmed. ML algorithms build mathematical models based on training data to make predictions or decisions.
+
+Supervised Learning is a type of machine learning where algorithms learn from labeled training data. The algorithm maps input variables to output variables, learning patterns that can be applied to new, unseen data. Common supervised learning algorithms include linear regression, logistic regression, decision trees, random forests, and support vector machines.
+
+Unsupervised Learning involves training algorithms on unlabeled data to find hidden patterns and intrinsic structures. Common unsupervised learning techniques include clustering (K-means, hierarchical clustering), dimensionality reduction (PCA, t-SNE), and association rule learning. Unsupervised learning is useful for exploratory data analysis and pattern discovery.
+
+Deep Learning is a subset of machine learning based on artificial neural networks with multiple layers. Deep learning models can learn hierarchical representations of data, making them particularly effective for complex tasks like image recognition, natural language processing, and speech recognition. Popular deep learning architectures include convolutional neural networks (CNNs) for computer vision and recurrent neural networks (RNNs) for sequential data.
+
+Neural Networks are computing systems inspired by biological neural networks in animal brains. They consist of interconnected nodes or neurons that process and transmit information. Each neuron receives input, processes it using an activation function, and passes the output to other neurons. Neural networks can be trained using backpropagation and gradient descent optimization.
+
+Transformers are a type of neural network architecture introduced in 2017 that revolutionized natural language processing. The transformer architecture uses self-attention mechanisms to weigh the importance of different words in a sequence. Models like BERT, GPT, and T5 are based on the transformer architecture. Transformers have enabled significant improvements in machine translation, text generation, and other NLP tasks.
+
+Reinforcement Learning is a type of machine learning where an agent learns to make decisions by performing actions in an environment to maximize cumulative reward. The agent learns through trial and error, receiving feedback in the form of rewards or penalties. Reinforcement learning has been successfully applied to game playing (AlphaGo), robotics, and autonomous systems.
+
+Transfer Learning is a machine learning technique where a model developed for one task is reused as the starting point for a model on a second task. This approach is particularly useful when there is limited data available for the target task. Pre-trained models like BERT and GPT can be fine-tuned for specific applications, reducing training time and improving performance.
+
+Natural Language Processing (NLP) is a field of artificial intelligence that focuses on enabling computers to understand, interpret, and generate human language. NLP tasks include text classification, sentiment analysis, machine translation, question answering, and text generation. Modern NLP heavily relies on transformer-based models and large language models.
+
+Computer Vision is a field of AI that trains computers to interpret and understand visual information from the world. Computer vision tasks include image classification, object detection, facial recognition, and image segmentation. Convolutional neural networks (CNNs) are the dominant architecture for computer vision tasks.
+
+Feature Engineering is the process of selecting, transforming, and creating variables (features) that are used to train machine learning models. Good features can significantly improve model performance, while poor features can lead to inaccurate predictions. Feature engineering requires domain knowledge and understanding of the data.
+
+Model Evaluation involves assessing the performance of machine learning models using various metrics and techniques. Common evaluation metrics include accuracy, precision, recall, F1-score, ROC-AUC, and mean squared error. Cross-validation is used to ensure models generalize well to unseen data and avoid overfitting.

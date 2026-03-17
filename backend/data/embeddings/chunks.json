@@ -1,0 +1,1614 @@
+[
+  {
+    "id": "ai_companies.txt_chunk_0",
+    "document_id": "ai_companies.txt",
+    "text": "OpenAI is an artificial intelligence research laboratory consisting of the for-profit corporation OpenAI LP and its parent company, the non-profit OpenAI Inc. The company conducts research in the field of artificial intelligence with the stated goal of promoting and developing friendly AI in a way",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 0,
+      "start_char": 0,
+      "end_char": 298
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_1",
+    "document_id": "ai_companies.txt",
+    "text": "eveloping friendly AI in a way that benefits humanity as a whole. OpenAI was founded in December 2015 by Sam Altman, Elon Musk, Greg Brockman, Ilya Sutskever, and others.\n\nOpenAI developed GPT (Generative Pre-trained Transformer), a series of large language models that includes GPT-3, GPT-3.5, and",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 1,
+      "start_char": 268,
+      "end_char": 566
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_2",
+    "document_id": "ai_companies.txt",
+    "text": "t includes GPT-3, GPT-3.5, and GPT-4. These models are used in various applications including ChatGPT, which was launched in November 2022 and quickly gained popularity for its ability to generate human-like text responses. Microsoft has invested billions of dollars in OpenAI and integrates GPT",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 2,
+      "start_char": 536,
+      "end_char": 831
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_3",
+    "document_id": "ai_companies.txt",
+    "text": "s in OpenAI and integrates GPT models into its products including Bing Chat and Microsoft Office.\n\nGoogle DeepMind is a British artificial intelligence research laboratory founded in September 2010 and acquired by Google in 2014. DeepMind is headquartered in London, England, and was founded by",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 3,
+      "start_char": 801,
+      "end_char": 1095
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_4",
+    "document_id": "ai_companies.txt",
+    "text": "n, England, and was founded by Demis Hassabis, Shane Legg, and Mustafa Suleyman. The company is best known for developing AlphaGo, an AI program that defeated world champion Lee Sedol in the game of Go in 2016.\n\nDeepMind created AlphaFold, an AI system that predicts protein structures with",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 4,
+      "start_char": 1065,
+      "end_char": 1355
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_5",
+    "document_id": "ai_companies.txt",
+    "text": "edicts protein structures with remarkable accuracy. The company has also developed AlphaZero, a general-purpose game-playing AI that mastered chess, shogi, and Go through self-play. DeepMind's research focuses on reinforcement learning, neural networks, and general artificial",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 5,
+      "start_char": 1325,
+      "end_char": 1601
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_6",
+    "document_id": "ai_companies.txt",
+    "text": "tworks, and general artificial intelligence.\n\nAnthropic is an AI research company founded in 2021 by former OpenAI employees Dario Amodei and Daniela Amodei. The company focuses on AI safety and research, developing Claude, a large language model designed to be more safe and interpretable.",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 6,
+      "start_char": 1571,
+      "end_char": 1861
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_7",
+    "document_id": "ai_companies.txt",
+    "text": "e more safe and interpretable. Anthropic has received significant funding from Google and other investors.\n\nMeta AI (formerly Facebook AI Research) is Meta's artificial intelligence research division. Meta AI develops various AI technologies including computer vision systems, natural language",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 7,
+      "start_char": 1831,
+      "end_char": 2124
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_8",
+    "document_id": "ai_companies.txt",
+    "text": "sion systems, natural language processing, and large language models like LLaMA. The research division is led by Yann LeCun, a pioneer in deep learning and convolutional neural networks.\n\nHugging Face is a French-American company that provides tools for machine learning and natural language",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 8,
+      "start_char": 2094,
+      "end_char": 2385
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_9",
+    "document_id": "ai_companies.txt",
+    "text": "learning and natural language processing. The company is known for the Transformers library, which provides pre-trained models for NLP tasks. Hugging Face was founded in 2016 by Clément Delplanque, Julien Chaumond, and Thomas Wolf. The company hosts thousands of models and datasets on its",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 9,
+      "start_char": 2355,
+      "end_char": 2645
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_10",
+    "document_id": "ai_companies.txt",
+    "text": "of models and datasets on its platform, making AI more accessible to developers and researchers.\n\nNVIDIA is an American technology company that designs graphics processing units (GPUs) for the gaming and professional markets. NVIDIA's GPUs are widely used for AI and machine learning applications.",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 10,
+      "start_char": 2615,
+      "end_char": 2913
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_11",
+    "document_id": "ai_companies.txt",
+    "text": "machine learning applications. The company was founded in 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem. NVIDIA's CUDA architecture enables parallel computing on GPUs, making them ideal for training large neural networks.\n\nTesla is an American electric vehicle and clean energy company",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 11,
+      "start_char": 2883,
+      "end_char": 3180
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_12",
+    "document_id": "ai_companies.txt",
+    "text": "hicle and clean energy company founded by Elon Musk in 2003. Tesla develops AI systems for self-driving cars through its Autopilot and Full Self-Driving (FSD) capabilities. The company uses computer vision, neural networks, and real-time processing to enable autonomous driving features. Tesla's AI",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 12,
+      "start_char": 3150,
+      "end_char": 3448
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_13",
+    "document_id": "ai_companies.txt",
+    "text": "s driving features. Tesla's AI team is led by Andrej Karpathy, a prominent researcher in deep learning.",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 13,
+      "start_char": 3418,
+      "end_char": 3718
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_0",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "Machine Learning is a subset of artificial intelligence that enables computer systems to learn and improve from experience without being explicitly programmed. ML algorithms build mathematical models based on training data to make predictions or decisions.\n\nSupervised Learning is a type of machine",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 0,
+      "start_char": 0,
+      "end_char": 298
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_1",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "Learning is a type of machine learning where algorithms learn from labeled training data. The algorithm maps input variables to output variables, learning patterns that can be applied to new, unseen data. Common supervised learning algorithms include linear regression, logistic regression,",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 1,
+      "start_char": 268,
+      "end_char": 559
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_2",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "gression, logistic regression, decision trees, random forests, and support vector machines.\n\nUnsupervised Learning involves training algorithms on unlabeled data to find hidden patterns and intrinsic structures. Common unsupervised learning techniques include clustering (K-means, hierarchical",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 2,
+      "start_char": 529,
+      "end_char": 822
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_3",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "stering (K-means, hierarchical clustering), dimensionality reduction (PCA, t-SNE), and association rule learning. Unsupervised learning is useful for exploratory data analysis and pattern discovery.\n\nDeep Learning is a subset of machine learning based on artificial neural networks with multiple",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 3,
+      "start_char": 792,
+      "end_char": 1087
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_4",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "neural networks with multiple layers. Deep learning models can learn hierarchical representations of data, making them particularly effective for complex tasks like image recognition, natural language processing, and speech recognition. Popular deep learning architectures include convolutional",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 4,
+      "start_char": 1057,
+      "end_char": 1352
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_5",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "tectures include convolutional neural networks (CNNs) for computer vision and recurrent neural networks (RNNs) for sequential data.\n\nNeural Networks are computing systems inspired by biological neural networks in animal brains. They consist of interconnected nodes or neurons that process and",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 5,
+      "start_char": 1322,
+      "end_char": 1614
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_6",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "es or neurons that process and transmit information. Each neuron receives input, processes it using an activation function, and passes the output to other neurons. Neural networks can be trained using backpropagation and gradient descent optimization.\n\nTransformers are a type of neural network",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 6,
+      "start_char": 1584,
+      "end_char": 1878
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_7",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "s are a type of neural network architecture introduced in 2017 that revolutionized natural language processing. The transformer architecture uses self-attention mechanisms to weigh the importance of different words in a sequence. Models like BERT, GPT, and T5 are based on the transformer",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 7,
+      "start_char": 1848,
+      "end_char": 2136
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_8",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "5 are based on the transformer architecture. Transformers have enabled significant improvements in machine translation, text generation, and other NLP tasks.\n\nReinforcement Learning is a type of machine learning where an agent learns to make decisions by performing actions in an environment to",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 8,
+      "start_char": 2106,
+      "end_char": 2400
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_9",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "g actions in an environment to maximize cumulative reward. The agent learns through trial and error, receiving feedback in the form of rewards or penalties. Reinforcement learning has been successfully applied to game playing (AlphaGo), robotics, and autonomous systems.\n\nTransfer Learning is a",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 9,
+      "start_char": 2370,
+      "end_char": 2664
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_10",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "stems.\n\nTransfer Learning is a machine learning technique where a model developed for one task is reused as the starting point for a model on a second task. This approach is particularly useful when there is limited data available for the target task. Pre-trained models like BERT and GPT can be",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 10,
+      "start_char": 2634,
+      "end_char": 2929
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_11",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "odels like BERT and GPT can be fine-tuned for specific applications, reducing training time and improving performance.\n\nNatural Language Processing (NLP) is a field of artificial intelligence that focuses on enabling computers to understand, interpret, and generate human language. NLP tasks include",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 11,
+      "start_char": 2899,
+      "end_char": 3198
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_12",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "an language. NLP tasks include text classification, sentiment analysis, machine translation, question answering, and text generation. Modern NLP heavily relies on transformer-based models and large language models.\n\nComputer Vision is a field of AI that trains computers to interpret and understand",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 12,
+      "start_char": 3168,
+      "end_char": 3466
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_13",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "rs to interpret and understand visual information from the world. Computer vision tasks include image classification, object detection, facial recognition, and image segmentation. Convolutional neural networks (CNNs) are the dominant architecture for computer vision tasks.\n\nFeature Engineering is",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 13,
+      "start_char": 3436,
+      "end_char": 3733
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_14",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "tasks.\n\nFeature Engineering is the process of selecting, transforming, and creating variables (features) that are used to train machine learning models. Good features can significantly improve model performance, while poor features can lead to inaccurate predictions. Feature engineering requires",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 14,
+      "start_char": 3703,
+      "end_char": 3999
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_15",
+    "document_id": "machine_learning_concepts.txt",
+    "text": ". Feature engineering requires domain knowledge and understanding of the data.\n\nModel Evaluation involves assessing the performance of machine learning models using various metrics and techniques. Common evaluation metrics include accuracy, precision, recall, F1-score, ROC-AUC, and mean squared",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 15,
+      "start_char": 3969,
+      "end_char": 4264
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_16",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "ore, ROC-AUC, and mean squared error. Cross-validation is used to ensure models generalize well to unseen data and avoid overfitting.",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 16,
+      "start_char": 4234,
+      "end_char": 4534
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_0",
+    "document_id": "ai_companies.txt",
+    "text": "OpenAI is an artificial intelligence research laboratory consisting of the for-profit corporation OpenAI LP and its parent company, the non-profit OpenAI Inc. The company conducts research in the field of artificial intelligence with the stated goal of promoting and developing friendly AI in a way",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 0,
+      "start_char": 0,
+      "end_char": 298
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_1",
+    "document_id": "ai_companies.txt",
+    "text": "eveloping friendly AI in a way that benefits humanity as a whole. OpenAI was founded in December 2015 by Sam Altman, Elon Musk, Greg Brockman, Ilya Sutskever, and others.\n\nOpenAI developed GPT (Generative Pre-trained Transformer), a series of large language models that includes GPT-3, GPT-3.5, and",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 1,
+      "start_char": 268,
+      "end_char": 566
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_2",
+    "document_id": "ai_companies.txt",
+    "text": "t includes GPT-3, GPT-3.5, and GPT-4. These models are used in various applications including ChatGPT, which was launched in November 2022 and quickly gained popularity for its ability to generate human-like text responses. Microsoft has invested billions of dollars in OpenAI and integrates GPT",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 2,
+      "start_char": 536,
+      "end_char": 831
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_3",
+    "document_id": "ai_companies.txt",
+    "text": "s in OpenAI and integrates GPT models into its products including Bing Chat and Microsoft Office.\n\nGoogle DeepMind is a British artificial intelligence research laboratory founded in September 2010 and acquired by Google in 2014. DeepMind is headquartered in London, England, and was founded by",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 3,
+      "start_char": 801,
+      "end_char": 1095
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_4",
+    "document_id": "ai_companies.txt",
+    "text": "n, England, and was founded by Demis Hassabis, Shane Legg, and Mustafa Suleyman. The company is best known for developing AlphaGo, an AI program that defeated world champion Lee Sedol in the game of Go in 2016.\n\nDeepMind created AlphaFold, an AI system that predicts protein structures with",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 4,
+      "start_char": 1065,
+      "end_char": 1355
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_5",
+    "document_id": "ai_companies.txt",
+    "text": "edicts protein structures with remarkable accuracy. The company has also developed AlphaZero, a general-purpose game-playing AI that mastered chess, shogi, and Go through self-play. DeepMind's research focuses on reinforcement learning, neural networks, and general artificial",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 5,
+      "start_char": 1325,
+      "end_char": 1601
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_6",
+    "document_id": "ai_companies.txt",
+    "text": "tworks, and general artificial intelligence.\n\nAnthropic is an AI research company founded in 2021 by former OpenAI employees Dario Amodei and Daniela Amodei. The company focuses on AI safety and research, developing Claude, a large language model designed to be more safe and interpretable.",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 6,
+      "start_char": 1571,
+      "end_char": 1861
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_7",
+    "document_id": "ai_companies.txt",
+    "text": "e more safe and interpretable. Anthropic has received significant funding from Google and other investors.\n\nMeta AI (formerly Facebook AI Research) is Meta's artificial intelligence research division. Meta AI develops various AI technologies including computer vision systems, natural language",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 7,
+      "start_char": 1831,
+      "end_char": 2124
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_8",
+    "document_id": "ai_companies.txt",
+    "text": "sion systems, natural language processing, and large language models like LLaMA. The research division is led by Yann LeCun, a pioneer in deep learning and convolutional neural networks.\n\nHugging Face is a French-American company that provides tools for machine learning and natural language",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 8,
+      "start_char": 2094,
+      "end_char": 2385
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_9",
+    "document_id": "ai_companies.txt",
+    "text": "learning and natural language processing. The company is known for the Transformers library, which provides pre-trained models for NLP tasks. Hugging Face was founded in 2016 by Clément Delplanque, Julien Chaumond, and Thomas Wolf. The company hosts thousands of models and datasets on its",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 9,
+      "start_char": 2355,
+      "end_char": 2645
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_10",
+    "document_id": "ai_companies.txt",
+    "text": "of models and datasets on its platform, making AI more accessible to developers and researchers.\n\nNVIDIA is an American technology company that designs graphics processing units (GPUs) for the gaming and professional markets. NVIDIA's GPUs are widely used for AI and machine learning applications.",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 10,
+      "start_char": 2615,
+      "end_char": 2913
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_11",
+    "document_id": "ai_companies.txt",
+    "text": "machine learning applications. The company was founded in 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem. NVIDIA's CUDA architecture enables parallel computing on GPUs, making them ideal for training large neural networks.\n\nTesla is an American electric vehicle and clean energy company",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 11,
+      "start_char": 2883,
+      "end_char": 3180
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_12",
+    "document_id": "ai_companies.txt",
+    "text": "hicle and clean energy company founded by Elon Musk in 2003. Tesla develops AI systems for self-driving cars through its Autopilot and Full Self-Driving (FSD) capabilities. The company uses computer vision, neural networks, and real-time processing to enable autonomous driving features. Tesla's AI",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 12,
+      "start_char": 3150,
+      "end_char": 3448
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_13",
+    "document_id": "ai_companies.txt",
+    "text": "s driving features. Tesla's AI team is led by Andrej Karpathy, a prominent researcher in deep learning.",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 13,
+      "start_char": 3418,
+      "end_char": 3718
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_0",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "Machine Learning is a subset of artificial intelligence that enables computer systems to learn and improve from experience without being explicitly programmed. ML algorithms build mathematical models based on training data to make predictions or decisions.\n\nSupervised Learning is a type of machine",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 0,
+      "start_char": 0,
+      "end_char": 298
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_1",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "Learning is a type of machine learning where algorithms learn from labeled training data. The algorithm maps input variables to output variables, learning patterns that can be applied to new, unseen data. Common supervised learning algorithms include linear regression, logistic regression,",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 1,
+      "start_char": 268,
+      "end_char": 559
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_2",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "gression, logistic regression, decision trees, random forests, and support vector machines.\n\nUnsupervised Learning involves training algorithms on unlabeled data to find hidden patterns and intrinsic structures. Common unsupervised learning techniques include clustering (K-means, hierarchical",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 2,
+      "start_char": 529,
+      "end_char": 822
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_3",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "stering (K-means, hierarchical clustering), dimensionality reduction (PCA, t-SNE), and association rule learning. Unsupervised learning is useful for exploratory data analysis and pattern discovery.\n\nDeep Learning is a subset of machine learning based on artificial neural networks with multiple",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 3,
+      "start_char": 792,
+      "end_char": 1087
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_4",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "neural networks with multiple layers. Deep learning models can learn hierarchical representations of data, making them particularly effective for complex tasks like image recognition, natural language processing, and speech recognition. Popular deep learning architectures include convolutional",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 4,
+      "start_char": 1057,
+      "end_char": 1352
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_5",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "tectures include convolutional neural networks (CNNs) for computer vision and recurrent neural networks (RNNs) for sequential data.\n\nNeural Networks are computing systems inspired by biological neural networks in animal brains. They consist of interconnected nodes or neurons that process and",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 5,
+      "start_char": 1322,
+      "end_char": 1614
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_6",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "es or neurons that process and transmit information. Each neuron receives input, processes it using an activation function, and passes the output to other neurons. Neural networks can be trained using backpropagation and gradient descent optimization.\n\nTransformers are a type of neural network",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 6,
+      "start_char": 1584,
+      "end_char": 1878
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_7",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "s are a type of neural network architecture introduced in 2017 that revolutionized natural language processing. The transformer architecture uses self-attention mechanisms to weigh the importance of different words in a sequence. Models like BERT, GPT, and T5 are based on the transformer",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 7,
+      "start_char": 1848,
+      "end_char": 2136
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_8",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "5 are based on the transformer architecture. Transformers have enabled significant improvements in machine translation, text generation, and other NLP tasks.\n\nReinforcement Learning is a type of machine learning where an agent learns to make decisions by performing actions in an environment to",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 8,
+      "start_char": 2106,
+      "end_char": 2400
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_9",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "g actions in an environment to maximize cumulative reward. The agent learns through trial and error, receiving feedback in the form of rewards or penalties. Reinforcement learning has been successfully applied to game playing (AlphaGo), robotics, and autonomous systems.\n\nTransfer Learning is a",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 9,
+      "start_char": 2370,
+      "end_char": 2664
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_10",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "stems.\n\nTransfer Learning is a machine learning technique where a model developed for one task is reused as the starting point for a model on a second task. This approach is particularly useful when there is limited data available for the target task. Pre-trained models like BERT and GPT can be",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 10,
+      "start_char": 2634,
+      "end_char": 2929
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_11",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "odels like BERT and GPT can be fine-tuned for specific applications, reducing training time and improving performance.\n\nNatural Language Processing (NLP) is a field of artificial intelligence that focuses on enabling computers to understand, interpret, and generate human language. NLP tasks include",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 11,
+      "start_char": 2899,
+      "end_char": 3198
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_12",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "an language. NLP tasks include text classification, sentiment analysis, machine translation, question answering, and text generation. Modern NLP heavily relies on transformer-based models and large language models.\n\nComputer Vision is a field of AI that trains computers to interpret and understand",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 12,
+      "start_char": 3168,
+      "end_char": 3466
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_13",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "rs to interpret and understand visual information from the world. Computer vision tasks include image classification, object detection, facial recognition, and image segmentation. Convolutional neural networks (CNNs) are the dominant architecture for computer vision tasks.\n\nFeature Engineering is",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 13,
+      "start_char": 3436,
+      "end_char": 3733
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_14",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "tasks.\n\nFeature Engineering is the process of selecting, transforming, and creating variables (features) that are used to train machine learning models. Good features can significantly improve model performance, while poor features can lead to inaccurate predictions. Feature engineering requires",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 14,
+      "start_char": 3703,
+      "end_char": 3999
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_15",
+    "document_id": "machine_learning_concepts.txt",
+    "text": ". Feature engineering requires domain knowledge and understanding of the data.\n\nModel Evaluation involves assessing the performance of machine learning models using various metrics and techniques. Common evaluation metrics include accuracy, precision, recall, F1-score, ROC-AUC, and mean squared",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 15,
+      "start_char": 3969,
+      "end_char": 4264
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_16",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "ore, ROC-AUC, and mean squared error. Cross-validation is used to ensure models generalize well to unseen data and avoid overfitting.",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 16,
+      "start_char": 4234,
+      "end_char": 4534
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_0",
+    "document_id": "ai_companies.txt",
+    "text": "OpenAI is an artificial intelligence research laboratory consisting of the for-profit corporation OpenAI LP and its parent company, the non-profit OpenAI Inc. The company conducts research in the field of artificial intelligence with the stated goal of promoting and developing friendly AI in a way",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 0,
+      "start_char": 0,
+      "end_char": 298
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_1",
+    "document_id": "ai_companies.txt",
+    "text": "eveloping friendly AI in a way that benefits humanity as a whole. OpenAI was founded in December 2015 by Sam Altman, Elon Musk, Greg Brockman, Ilya Sutskever, and others.\n\nOpenAI developed GPT (Generative Pre-trained Transformer), a series of large language models that includes GPT-3, GPT-3.5, and",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 1,
+      "start_char": 268,
+      "end_char": 566
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_2",
+    "document_id": "ai_companies.txt",
+    "text": "t includes GPT-3, GPT-3.5, and GPT-4. These models are used in various applications including ChatGPT, which was launched in November 2022 and quickly gained popularity for its ability to generate human-like text responses. Microsoft has invested billions of dollars in OpenAI and integrates GPT",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 2,
+      "start_char": 536,
+      "end_char": 831
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_3",
+    "document_id": "ai_companies.txt",
+    "text": "s in OpenAI and integrates GPT models into its products including Bing Chat and Microsoft Office.\n\nGoogle DeepMind is a British artificial intelligence research laboratory founded in September 2010 and acquired by Google in 2014. DeepMind is headquartered in London, England, and was founded by",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 3,
+      "start_char": 801,
+      "end_char": 1095
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_4",
+    "document_id": "ai_companies.txt",
+    "text": "n, England, and was founded by Demis Hassabis, Shane Legg, and Mustafa Suleyman. The company is best known for developing AlphaGo, an AI program that defeated world champion Lee Sedol in the game of Go in 2016.\n\nDeepMind created AlphaFold, an AI system that predicts protein structures with",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 4,
+      "start_char": 1065,
+      "end_char": 1355
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_5",
+    "document_id": "ai_companies.txt",
+    "text": "edicts protein structures with remarkable accuracy. The company has also developed AlphaZero, a general-purpose game-playing AI that mastered chess, shogi, and Go through self-play. DeepMind's research focuses on reinforcement learning, neural networks, and general artificial",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 5,
+      "start_char": 1325,
+      "end_char": 1601
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_6",
+    "document_id": "ai_companies.txt",
+    "text": "tworks, and general artificial intelligence.\n\nAnthropic is an AI research company founded in 2021 by former OpenAI employees Dario Amodei and Daniela Amodei. The company focuses on AI safety and research, developing Claude, a large language model designed to be more safe and interpretable.",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 6,
+      "start_char": 1571,
+      "end_char": 1861
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_7",
+    "document_id": "ai_companies.txt",
+    "text": "e more safe and interpretable. Anthropic has received significant funding from Google and other investors.\n\nMeta AI (formerly Facebook AI Research) is Meta's artificial intelligence research division. Meta AI develops various AI technologies including computer vision systems, natural language",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 7,
+      "start_char": 1831,
+      "end_char": 2124
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_8",
+    "document_id": "ai_companies.txt",
+    "text": "sion systems, natural language processing, and large language models like LLaMA. The research division is led by Yann LeCun, a pioneer in deep learning and convolutional neural networks.\n\nHugging Face is a French-American company that provides tools for machine learning and natural language",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 8,
+      "start_char": 2094,
+      "end_char": 2385
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_9",
+    "document_id": "ai_companies.txt",
+    "text": "learning and natural language processing. The company is known for the Transformers library, which provides pre-trained models for NLP tasks. Hugging Face was founded in 2016 by Clément Delplanque, Julien Chaumond, and Thomas Wolf. The company hosts thousands of models and datasets on its",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 9,
+      "start_char": 2355,
+      "end_char": 2645
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_10",
+    "document_id": "ai_companies.txt",
+    "text": "of models and datasets on its platform, making AI more accessible to developers and researchers.\n\nNVIDIA is an American technology company that designs graphics processing units (GPUs) for the gaming and professional markets. NVIDIA's GPUs are widely used for AI and machine learning applications.",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 10,
+      "start_char": 2615,
+      "end_char": 2913
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_11",
+    "document_id": "ai_companies.txt",
+    "text": "machine learning applications. The company was founded in 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem. NVIDIA's CUDA architecture enables parallel computing on GPUs, making them ideal for training large neural networks.\n\nTesla is an American electric vehicle and clean energy company",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 11,
+      "start_char": 2883,
+      "end_char": 3180
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_12",
+    "document_id": "ai_companies.txt",
+    "text": "hicle and clean energy company founded by Elon Musk in 2003. Tesla develops AI systems for self-driving cars through its Autopilot and Full Self-Driving (FSD) capabilities. The company uses computer vision, neural networks, and real-time processing to enable autonomous driving features. Tesla's AI",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 12,
+      "start_char": 3150,
+      "end_char": 3448
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_13",
+    "document_id": "ai_companies.txt",
+    "text": "s driving features. Tesla's AI team is led by Andrej Karpathy, a prominent researcher in deep learning.",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 13,
+      "start_char": 3418,
+      "end_char": 3718
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_0",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "Machine Learning is a subset of artificial intelligence that enables computer systems to learn and improve from experience without being explicitly programmed. ML algorithms build mathematical models based on training data to make predictions or decisions.\n\nSupervised Learning is a type of machine",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 0,
+      "start_char": 0,
+      "end_char": 298
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_1",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "Learning is a type of machine learning where algorithms learn from labeled training data. The algorithm maps input variables to output variables, learning patterns that can be applied to new, unseen data. Common supervised learning algorithms include linear regression, logistic regression,",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 1,
+      "start_char": 268,
+      "end_char": 559
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_2",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "gression, logistic regression, decision trees, random forests, and support vector machines.\n\nUnsupervised Learning involves training algorithms on unlabeled data to find hidden patterns and intrinsic structures. Common unsupervised learning techniques include clustering (K-means, hierarchical",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 2,
+      "start_char": 529,
+      "end_char": 822
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_3",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "stering (K-means, hierarchical clustering), dimensionality reduction (PCA, t-SNE), and association rule learning. Unsupervised learning is useful for exploratory data analysis and pattern discovery.\n\nDeep Learning is a subset of machine learning based on artificial neural networks with multiple",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 3,
+      "start_char": 792,
+      "end_char": 1087
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_4",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "neural networks with multiple layers. Deep learning models can learn hierarchical representations of data, making them particularly effective for complex tasks like image recognition, natural language processing, and speech recognition. Popular deep learning architectures include convolutional",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 4,
+      "start_char": 1057,
+      "end_char": 1352
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_5",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "tectures include convolutional neural networks (CNNs) for computer vision and recurrent neural networks (RNNs) for sequential data.\n\nNeural Networks are computing systems inspired by biological neural networks in animal brains. They consist of interconnected nodes or neurons that process and",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 5,
+      "start_char": 1322,
+      "end_char": 1614
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_6",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "es or neurons that process and transmit information. Each neuron receives input, processes it using an activation function, and passes the output to other neurons. Neural networks can be trained using backpropagation and gradient descent optimization.\n\nTransformers are a type of neural network",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 6,
+      "start_char": 1584,
+      "end_char": 1878
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_7",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "s are a type of neural network architecture introduced in 2017 that revolutionized natural language processing. The transformer architecture uses self-attention mechanisms to weigh the importance of different words in a sequence. Models like BERT, GPT, and T5 are based on the transformer",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 7,
+      "start_char": 1848,
+      "end_char": 2136
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_8",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "5 are based on the transformer architecture. Transformers have enabled significant improvements in machine translation, text generation, and other NLP tasks.\n\nReinforcement Learning is a type of machine learning where an agent learns to make decisions by performing actions in an environment to",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 8,
+      "start_char": 2106,
+      "end_char": 2400
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_9",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "g actions in an environment to maximize cumulative reward. The agent learns through trial and error, receiving feedback in the form of rewards or penalties. Reinforcement learning has been successfully applied to game playing (AlphaGo), robotics, and autonomous systems.\n\nTransfer Learning is a",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 9,
+      "start_char": 2370,
+      "end_char": 2664
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_10",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "stems.\n\nTransfer Learning is a machine learning technique where a model developed for one task is reused as the starting point for a model on a second task. This approach is particularly useful when there is limited data available for the target task. Pre-trained models like BERT and GPT can be",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 10,
+      "start_char": 2634,
+      "end_char": 2929
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_11",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "odels like BERT and GPT can be fine-tuned for specific applications, reducing training time and improving performance.\n\nNatural Language Processing (NLP) is a field of artificial intelligence that focuses on enabling computers to understand, interpret, and generate human language. NLP tasks include",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 11,
+      "start_char": 2899,
+      "end_char": 3198
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_12",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "an language. NLP tasks include text classification, sentiment analysis, machine translation, question answering, and text generation. Modern NLP heavily relies on transformer-based models and large language models.\n\nComputer Vision is a field of AI that trains computers to interpret and understand",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 12,
+      "start_char": 3168,
+      "end_char": 3466
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_13",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "rs to interpret and understand visual information from the world. Computer vision tasks include image classification, object detection, facial recognition, and image segmentation. Convolutional neural networks (CNNs) are the dominant architecture for computer vision tasks.\n\nFeature Engineering is",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 13,
+      "start_char": 3436,
+      "end_char": 3733
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_14",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "tasks.\n\nFeature Engineering is the process of selecting, transforming, and creating variables (features) that are used to train machine learning models. Good features can significantly improve model performance, while poor features can lead to inaccurate predictions. Feature engineering requires",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 14,
+      "start_char": 3703,
+      "end_char": 3999
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_15",
+    "document_id": "machine_learning_concepts.txt",
+    "text": ". Feature engineering requires domain knowledge and understanding of the data.\n\nModel Evaluation involves assessing the performance of machine learning models using various metrics and techniques. Common evaluation metrics include accuracy, precision, recall, F1-score, ROC-AUC, and mean squared",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 15,
+      "start_char": 3969,
+      "end_char": 4264
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_16",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "ore, ROC-AUC, and mean squared error. Cross-validation is used to ensure models generalize well to unseen data and avoid overfitting.",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 16,
+      "start_char": 4234,
+      "end_char": 4534
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_0",
+    "document_id": "ai_companies.txt",
+    "text": "OpenAI is an artificial intelligence research laboratory consisting of the for-profit corporation OpenAI LP and its parent company, the non-profit OpenAI Inc. The company conducts research in the field of artificial intelligence with the stated goal of promoting and developing friendly AI in a way",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 0,
+      "start_char": 0,
+      "end_char": 298
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_1",
+    "document_id": "ai_companies.txt",
+    "text": "eveloping friendly AI in a way that benefits humanity as a whole. OpenAI was founded in December 2015 by Sam Altman, Elon Musk, Greg Brockman, Ilya Sutskever, and others.\n\nOpenAI developed GPT (Generative Pre-trained Transformer), a series of large language models that includes GPT-3, GPT-3.5, and",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 1,
+      "start_char": 268,
+      "end_char": 566
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_2",
+    "document_id": "ai_companies.txt",
+    "text": "t includes GPT-3, GPT-3.5, and GPT-4. These models are used in various applications including ChatGPT, which was launched in November 2022 and quickly gained popularity for its ability to generate human-like text responses. Microsoft has invested billions of dollars in OpenAI and integrates GPT",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 2,
+      "start_char": 536,
+      "end_char": 831
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_3",
+    "document_id": "ai_companies.txt",
+    "text": "s in OpenAI and integrates GPT models into its products including Bing Chat and Microsoft Office.\n\nGoogle DeepMind is a British artificial intelligence research laboratory founded in September 2010 and acquired by Google in 2014. DeepMind is headquartered in London, England, and was founded by",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 3,
+      "start_char": 801,
+      "end_char": 1095
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_4",
+    "document_id": "ai_companies.txt",
+    "text": "n, England, and was founded by Demis Hassabis, Shane Legg, and Mustafa Suleyman. The company is best known for developing AlphaGo, an AI program that defeated world champion Lee Sedol in the game of Go in 2016.\n\nDeepMind created AlphaFold, an AI system that predicts protein structures with",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 4,
+      "start_char": 1065,
+      "end_char": 1355
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_5",
+    "document_id": "ai_companies.txt",
+    "text": "edicts protein structures with remarkable accuracy. The company has also developed AlphaZero, a general-purpose game-playing AI that mastered chess, shogi, and Go through self-play. DeepMind's research focuses on reinforcement learning, neural networks, and general artificial",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 5,
+      "start_char": 1325,
+      "end_char": 1601
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_6",
+    "document_id": "ai_companies.txt",
+    "text": "tworks, and general artificial intelligence.\n\nAnthropic is an AI research company founded in 2021 by former OpenAI employees Dario Amodei and Daniela Amodei. The company focuses on AI safety and research, developing Claude, a large language model designed to be more safe and interpretable.",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 6,
+      "start_char": 1571,
+      "end_char": 1861
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_7",
+    "document_id": "ai_companies.txt",
+    "text": "e more safe and interpretable. Anthropic has received significant funding from Google and other investors.\n\nMeta AI (formerly Facebook AI Research) is Meta's artificial intelligence research division. Meta AI develops various AI technologies including computer vision systems, natural language",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 7,
+      "start_char": 1831,
+      "end_char": 2124
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_8",
+    "document_id": "ai_companies.txt",
+    "text": "sion systems, natural language processing, and large language models like LLaMA. The research division is led by Yann LeCun, a pioneer in deep learning and convolutional neural networks.\n\nHugging Face is a French-American company that provides tools for machine learning and natural language",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 8,
+      "start_char": 2094,
+      "end_char": 2385
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_9",
+    "document_id": "ai_companies.txt",
+    "text": "learning and natural language processing. The company is known for the Transformers library, which provides pre-trained models for NLP tasks. Hugging Face was founded in 2016 by Clément Delplanque, Julien Chaumond, and Thomas Wolf. The company hosts thousands of models and datasets on its",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 9,
+      "start_char": 2355,
+      "end_char": 2645
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_10",
+    "document_id": "ai_companies.txt",
+    "text": "of models and datasets on its platform, making AI more accessible to developers and researchers.\n\nNVIDIA is an American technology company that designs graphics processing units (GPUs) for the gaming and professional markets. NVIDIA's GPUs are widely used for AI and machine learning applications.",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 10,
+      "start_char": 2615,
+      "end_char": 2913
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_11",
+    "document_id": "ai_companies.txt",
+    "text": "machine learning applications. The company was founded in 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem. NVIDIA's CUDA architecture enables parallel computing on GPUs, making them ideal for training large neural networks.\n\nTesla is an American electric vehicle and clean energy company",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 11,
+      "start_char": 2883,
+      "end_char": 3180
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_12",
+    "document_id": "ai_companies.txt",
+    "text": "hicle and clean energy company founded by Elon Musk in 2003. Tesla develops AI systems for self-driving cars through its Autopilot and Full Self-Driving (FSD) capabilities. The company uses computer vision, neural networks, and real-time processing to enable autonomous driving features. Tesla's AI",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 12,
+      "start_char": 3150,
+      "end_char": 3448
+    }
+  },
+  {
+    "id": "ai_companies.txt_chunk_13",
+    "document_id": "ai_companies.txt",
+    "text": "s driving features. Tesla's AI team is led by Andrej Karpathy, a prominent researcher in deep learning.",
+    "metadata": {
+      "title": "ai_companies",
+      "file_path": "data\\documents\\ai_companies.txt",
+      "file_type": ".txt",
+      "chunk_index": 13,
+      "start_char": 3418,
+      "end_char": 3718
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_0",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "Machine Learning is a subset of artificial intelligence that enables computer systems to learn and improve from experience without being explicitly programmed. ML algorithms build mathematical models based on training data to make predictions or decisions.\n\nSupervised Learning is a type of machine",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 0,
+      "start_char": 0,
+      "end_char": 298
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_1",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "Learning is a type of machine learning where algorithms learn from labeled training data. The algorithm maps input variables to output variables, learning patterns that can be applied to new, unseen data. Common supervised learning algorithms include linear regression, logistic regression,",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 1,
+      "start_char": 268,
+      "end_char": 559
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_2",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "gression, logistic regression, decision trees, random forests, and support vector machines.\n\nUnsupervised Learning involves training algorithms on unlabeled data to find hidden patterns and intrinsic structures. Common unsupervised learning techniques include clustering (K-means, hierarchical",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 2,
+      "start_char": 529,
+      "end_char": 822
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_3",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "stering (K-means, hierarchical clustering), dimensionality reduction (PCA, t-SNE), and association rule learning. Unsupervised learning is useful for exploratory data analysis and pattern discovery.\n\nDeep Learning is a subset of machine learning based on artificial neural networks with multiple",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 3,
+      "start_char": 792,
+      "end_char": 1087
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_4",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "neural networks with multiple layers. Deep learning models can learn hierarchical representations of data, making them particularly effective for complex tasks like image recognition, natural language processing, and speech recognition. Popular deep learning architectures include convolutional",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 4,
+      "start_char": 1057,
+      "end_char": 1352
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_5",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "tectures include convolutional neural networks (CNNs) for computer vision and recurrent neural networks (RNNs) for sequential data.\n\nNeural Networks are computing systems inspired by biological neural networks in animal brains. They consist of interconnected nodes or neurons that process and",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 5,
+      "start_char": 1322,
+      "end_char": 1614
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_6",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "es or neurons that process and transmit information. Each neuron receives input, processes it using an activation function, and passes the output to other neurons. Neural networks can be trained using backpropagation and gradient descent optimization.\n\nTransformers are a type of neural network",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 6,
+      "start_char": 1584,
+      "end_char": 1878
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_7",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "s are a type of neural network architecture introduced in 2017 that revolutionized natural language processing. The transformer architecture uses self-attention mechanisms to weigh the importance of different words in a sequence. Models like BERT, GPT, and T5 are based on the transformer",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 7,
+      "start_char": 1848,
+      "end_char": 2136
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_8",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "5 are based on the transformer architecture. Transformers have enabled significant improvements in machine translation, text generation, and other NLP tasks.\n\nReinforcement Learning is a type of machine learning where an agent learns to make decisions by performing actions in an environment to",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 8,
+      "start_char": 2106,
+      "end_char": 2400
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_9",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "g actions in an environment to maximize cumulative reward. The agent learns through trial and error, receiving feedback in the form of rewards or penalties. Reinforcement learning has been successfully applied to game playing (AlphaGo), robotics, and autonomous systems.\n\nTransfer Learning is a",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 9,
+      "start_char": 2370,
+      "end_char": 2664
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_10",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "stems.\n\nTransfer Learning is a machine learning technique where a model developed for one task is reused as the starting point for a model on a second task. This approach is particularly useful when there is limited data available for the target task. Pre-trained models like BERT and GPT can be",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 10,
+      "start_char": 2634,
+      "end_char": 2929
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_11",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "odels like BERT and GPT can be fine-tuned for specific applications, reducing training time and improving performance.\n\nNatural Language Processing (NLP) is a field of artificial intelligence that focuses on enabling computers to understand, interpret, and generate human language. NLP tasks include",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 11,
+      "start_char": 2899,
+      "end_char": 3198
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_12",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "an language. NLP tasks include text classification, sentiment analysis, machine translation, question answering, and text generation. Modern NLP heavily relies on transformer-based models and large language models.\n\nComputer Vision is a field of AI that trains computers to interpret and understand",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 12,
+      "start_char": 3168,
+      "end_char": 3466
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_13",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "rs to interpret and understand visual information from the world. Computer vision tasks include image classification, object detection, facial recognition, and image segmentation. Convolutional neural networks (CNNs) are the dominant architecture for computer vision tasks.\n\nFeature Engineering is",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 13,
+      "start_char": 3436,
+      "end_char": 3733
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_14",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "tasks.\n\nFeature Engineering is the process of selecting, transforming, and creating variables (features) that are used to train machine learning models. Good features can significantly improve model performance, while poor features can lead to inaccurate predictions. Feature engineering requires",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 14,
+      "start_char": 3703,
+      "end_char": 3999
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_15",
+    "document_id": "machine_learning_concepts.txt",
+    "text": ". Feature engineering requires domain knowledge and understanding of the data.\n\nModel Evaluation involves assessing the performance of machine learning models using various metrics and techniques. Common evaluation metrics include accuracy, precision, recall, F1-score, ROC-AUC, and mean squared",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 15,
+      "start_char": 3969,
+      "end_char": 4264
+    }
+  },
+  {
+    "id": "machine_learning_concepts.txt_chunk_16",
+    "document_id": "machine_learning_concepts.txt",
+    "text": "ore, ROC-AUC, and mean squared error. Cross-validation is used to ensure models generalize well to unseen data and avoid overfitting.",
+    "metadata": {
+      "title": "machine_learning_concepts",
+      "file_path": "data\\documents\\machine_learning_concepts.txt",
+      "file_type": ".txt",
+      "chunk_index": 16,
+      "start_char": 4234,
+      "end_char": 4534
+    }
+  }
+]
